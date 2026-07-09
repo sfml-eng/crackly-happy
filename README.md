@@ -1,27 +1,138 @@
-# Proyecto Crackly Happy
+# 🥠 Crackly Happy
 
-Este es el archivo README para el proyecto de la aplicación web de Crackly Happy.
+Sistema web desarrollado como proyecto académico para la gestión integral de una empresa de galletas de la fortuna. La plataforma permite administrar clientes, pedidos, producción, facturación y procesos administrativos desde una única aplicación web, incorporando además un chatbot inteligente basado en Google Gemini y una pasarela de pagos.
 
-## Documentación del Chatbot
+---
 
-El chatbot del dashboard de cliente está impulsado por la API de Google Gemini y está diseñado para responder preguntas de los usuarios en lenguaje natural.
+## 📋 Descripción
 
-### Capacidades del Chatbot
+Crackly Happy es una aplicación web desarrollada con **Flask** que centraliza la gestión de los procesos operativos y administrativos de una empresa de galletas de la fortuna.
 
-El chatbot puede responder a una variedad de preguntas basadas en dos fuentes de información:
+El proyecto fue desarrollado aplicando la metodología ágil **Scrum** y siguiendo las etapas del **Ciclo de Vida del Desarrollo de Software (SDLC)**, incluyendo análisis, diseño, desarrollo, pruebas e implementación.
 
-1.  **Información Dinámica de la Base de Datos:**
-    *   Preguntas sobre las **líneas de productos** disponibles.
-    *   Consultas sobre **productos específicos**, sus precios y descripciones.
-    *   Preguntas sobre cuál es el producto más económico, el más caro, etc.
+---
 
-2.  **Información General (Estática):**
-    *   **Ubicación:** "¿Dónde están ubicados?"
-    *   **Horarios:** "¿Cuál es su horario de atención?"
-    *   **Envíos:** "¿Hacen envíos a otras ciudades?"
-    *   **Métodos de pago:** "¿Qué métodos de pago aceptan?"
-    *   **Personalizaciones:** "¿Ofrecen galletas personalizadas?"
+## 🚀 Funcionalidades
 
-### Acciones Especiales
+- Gestión de clientes.
+- Gestión de pedidos.
+- Gestión de producción.
+- Facturación.
+- Administración de usuarios.
+- Catálogo de productos.
+- Chatbot inteligente basado en Google Gemini.
+- Pasarela de pagos.
+- Generación de documentos PDF.
 
-*   **Ver Catálogo:** Si un usuario pregunta por el "catálogo" o los "productos", el chatbot responderá con un botón que redirige al usuario a la página del catálogo de productos. Esto se logra mediante la detección de la palabra clave `[ACTION:VIEW_CATALOG]` en la respuesta de la IA.
+---
+
+## 🤖 Chatbot Inteligente
+
+El sistema incorpora un chatbot desarrollado con **Google Gemini**, capaz de responder consultas de los usuarios utilizando información del sistema y datos generales de la empresa.
+
+### Capacidades
+
+#### Información dinámica
+
+El chatbot consulta la base de datos para responder preguntas relacionadas con:
+
+- Productos disponibles.
+- Líneas de productos.
+- Precios.
+- Descripciones.
+- Producto más económico.
+- Producto más costoso.
+
+#### Información general
+
+También responde preguntas frecuentes como:
+
+- Ubicación de la empresa.
+- Horarios de atención.
+- Métodos de pago.
+- Cobertura de envíos.
+- Productos personalizados.
+
+#### Acciones automáticas
+
+Cuando el usuario solicita el catálogo de productos, el chatbot genera automáticamente un botón que redirige al catálogo mediante la acción:
+
+```
+[ACTION:VIEW_CATALOG]
+```
+
+---
+
+## 🛠 Tecnologías utilizadas
+
+- Python
+- Flask
+- HTML5
+- CSS3
+- JavaScript
+- SQL
+- Google Gemini API
+- Flask-Mail
+- ReportLab
+- WeasyPrint
+- PDFKit
+
+---
+
+## 👨‍💻 Mi participación
+
+Durante el desarrollo del proyecto:
+
+- Lideré la organización y coordinación del equipo.
+- Participé en el análisis y diseño de la solución.
+- Desarrollé funcionalidades de los módulos principales.
+- Implementé la integración del chatbot basado en Google Gemini.
+- Integré una pasarela de pagos.
+- Realicé pruebas funcionales para validar el correcto funcionamiento del sistema.
+
+---
+
+## 📄 Documentación
+
+La carpeta `docs` contiene:
+
+- Manual Técnico
+- Manual de Usuario
+
+---
+
+## ⚙️ Instalación
+
+1. Clonar el repositorio.
+
+```bash
+git clone https://github.com/sfml-eng/crackly-happy.git
+```
+
+2. Instalar dependencias.
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Configurar las variables de entorno correspondientes.
+
+4. Ejecutar la aplicación.
+
+```bash
+python app.py
+```
+
+---
+
+## 📚 Estado del proyecto
+
+✅ Proyecto académico finalizado.
+
+---
+
+## 👤 Autor
+
+**Samuel Felipe Marín Lara**
+
+Estudiante de Ingeniería de Sistemas
